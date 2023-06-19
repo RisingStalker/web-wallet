@@ -1,4 +1,3 @@
-import { useState } from 'react';
 // mui
 import { Box } from '@mui/material';
 // next
@@ -7,9 +6,9 @@ import Head from 'next/head';
 import CustomContainer from 'src/components/custom-container/CustomContainer';
 import DashboardLayout from '../../layouts/dashboard';
 
+import MainHeader from './components/MainHeader';
 import CarouselBox from './components/CarouselBox';
 import HistoryBox from './components/HistoryBox';
-import WalletHeader from './components/WalletHeader';
 
 // ----------------------------------------------------------------------
 
@@ -18,17 +17,15 @@ Dashboard.getLayout = (page: React.ReactElement) => <DashboardLayout>{page}</Das
 // ----------------------------------------------------------------------
 
 export default function Dashboard() {
-  const [wallet, setWallet] = useState('WISDOM');
-
   return (
     <>
       <Head>
-        <title> Newwit - Wallet - WISDOM</title>
+        <title> Newwit - Wallet</title>
       </Head>
 
       <CustomContainer>
         <Box>
-          <WalletHeader />
+          <MainHeader />
         </Box>
         <Box mt={2.5}>
           <CarouselBox />
