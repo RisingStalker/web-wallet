@@ -102,16 +102,9 @@ export default function Withdraw() {
                     startAdornment: (
                       <InputAdornment position="start">
                         <Image
-                          src="/assets/icons/wallets/ic_wisdom_20.svg"
+                          src="/assets/icons/wallets/ic_matic_20.svg"
                           sx={{ width: ICON.SIZE.sm, height: ICON.SIZE.sm }}
                         />
-                      </InputAdornment>
-                    ),
-                    endAdornment: (
-                      <InputAdornment position="end">
-                        <CustomButton bstyle="text" onClick={handleMaxAmount}>
-                          MAX
-                        </CustomButton>
                       </InputAdornment>
                     ),
                   }}
